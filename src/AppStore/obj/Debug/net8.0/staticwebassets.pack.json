@@ -1,0 +1,57 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\aspnet\\src\\AppStore\\wwwroot\\Uploads\\01200c6e-2024-4cac-918e-f1994d165cd7.png",
+      "PackagePath": "staticwebassets\\Uploads\\01200c6e-2024-4cac-918e-f1994d165cd7.png"
+    },
+    {
+      "Id": "C:\\aspnet\\src\\AppStore\\wwwroot\\Uploads\\135d4ccf-831e-46f5-aac5-d104b53a0980.png",
+      "PackagePath": "staticwebassets\\Uploads\\135d4ccf-831e-46f5-aac5-d104b53a0980.png"
+    },
+    {
+      "Id": "C:\\aspnet\\src\\AppStore\\wwwroot\\Uploads\\7b748a65-e507-4865-aba1-56384ab80428.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\7b748a65-e507-4865-aba1-56384ab80428.jpg"
+    },
+    {
+      "Id": "C:\\aspnet\\src\\AppStore\\wwwroot\\Uploads\\8e76083e-3fc4-4761-9922-abe44f2e6c4a.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\8e76083e-3fc4-4761-9922-abe44f2e6c4a.jpg"
+    },
+    {
+      "Id": "C:\\aspnet\\src\\AppStore\\wwwroot\\Uploads\\dccf2ab7-1a93-4845-9f5a-46d74058af4f.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\dccf2ab7-1a93-4845-9f5a-46d74058af4f.jpg"
+    },
+    {
+      "Id": "C:\\aspnet\\src\\AppStore\\wwwroot\\Uploads\\harry.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\harry.jpg"
+    },
+    {
+      "Id": "C:\\aspnet\\src\\AppStore\\wwwroot\\Uploads\\quijote.jpg",
+      "PackagePath": "staticwebassets\\Uploads\\quijote.jpg"
+    },
+    {
+      "Id": "C:\\aspnet\\src\\AppStore\\wwwroot\\css\\form.css",
+      "PackagePath": "staticwebassets\\css\\form.css"
+    },
+    {
+      "Id": "C:\\aspnet\\src\\AppStore\\wwwroot\\css\\style.css",
+      "PackagePath": "staticwebassets\\css\\style.css"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.AppStore.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.AppStore.props",
+      "PackagePath": "build\\AppStore.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.AppStore.props",
+      "PackagePath": "buildMultiTargeting\\AppStore.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.AppStore.props",
+      "PackagePath": "buildTransitive\\AppStore.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
